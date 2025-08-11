@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif, bold;
+  place-items: center;
+  font-weight: 400;
+  scrollbar-width: none;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 100%;
+  min-height: 100vh;
+}
+
+.tourism-page {
+  background-color: #19222b !important;
+
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+     background-color: #e5ded6;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+

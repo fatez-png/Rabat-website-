@@ -1,0 +1,50 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  font-weight: 500;
+  color: #19222b;
+}
+
+h2{
+  font-size: 0.4em;
+  font-weight: 300;
+  color: #eb5a4e;
+}
+
+.nav-items {
+  text-shadow: "2px 2px 4px rgba(0, 0, 0, 0.5)";
+  font-weight: 700;
+  color: #e5ded6;
+  text-decoration: inherit;
+  background-color: #19222b;
+}
+.nav-signup {
+  font-weight: 700;
+  background-color: #19222b;
+  color: #e5ded6;
+}
+.nav-login {
+  font-weight: 700;
+  background-color: #e5ded6;
+  color: #19222b;
+}
+
+.pidk {
+  font-size: 18px;
+  font-weight: 600;
+  color: #eb5a4e;
+}
+
+/* Card Grid Layout */
+.cardbody {
+  color: #19222b;
+  font-size: 18px;
+  font-weight: 600;
+}
+
